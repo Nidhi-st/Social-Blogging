@@ -1,0 +1,143 @@
+body{
+  background-color: #e6eff7;
+	margin: 0px; 
+	padding: 0px; 
+	font-family: 'Inter', sans-serif;
+}
+.container{
+	max-width: 1140px; 
+	margin: 0px auto;
+}
+.blog-header{
+   
+	border-bottom: 1px solid #ddd;
+	display: flex;
+}
+.header-left h1{
+	font-size: 25px;
+}
+.header-left h1 span{
+	color: #C32323;
+}
+
+.header-right .profile-image{
+	width: 30px;
+	height: 30px;
+	border-radius: 20px;
+}
+.blogheader{
+    background-color: #fcfeff;
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.06);
+}
+.top-header{
+	border-bottom: 1px solid #ddd;
+}
+.filters-label{
+	height: 90px;
+    line-height: 90px;
+    padding: 0 36px 0 20px;
+    border-right: 1px solid #ddd;
+}
+ label {
+	display: block;
+    color: #999;
+    font-weight: bold;
+	padding-left: 10px;
+}
+.header-filters .created-by,
+.header-filters .published-date {
+	padding: 0 20px;
+}
+.header-filters select {
+	background: #eee;
+    border: none;
+    padding: 10px;
+    color: #999;
+    font-size: 18px;
+    border-radius: 25px;
+    width: 150px;
+    margin-top: 6px;
+}
+.d-flex{
+	display: flex;
+   	 justify-content: space-between;
+    	align-items: center;
+}
+.header-right {
+	display: flex; 
+	align-items: center;
+}
+.header-right strong{
+	color: #000; 
+	font-family: Inter; 
+	font-size: 13px; 
+	font-weight: 600;
+	padding-left: 10px;
+}
+.arrow{
+	padding-left: 4px;
+	width: 15px;
+	margin-top:3px;
+}
+.search{
+    position: relative;
+    
+    
+}
+.search input{
+    background-color: #eee;
+    border-radius: 25px;
+    padding: 10px;
+    border: none;
+    color: #999;
+    font-size: 18px;
+    width: 150px;
+    margin-top: 6px;
+}
+.search_icon{
+    position: absolute;
+    top: 40px;left: 122px;
+}
+.section{
+    color: #000000;
+    margin-left: 85px;
+}
+.main_post{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.post_footer{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_main_img img{
+    border-radius: 180px ;
+}
+.inner-post-img img{
+    border-radius:10px;
+}
+.inner_post {
+    flex-wrap: wrap;
+    background: #d4e0eb;
+    padding: 13px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.last_div{
+    background-color: #f6f8fa;
+}
+.end_fotter{
+    
+    display: flex;
+    justify-content: space-between;
+}
+.last_fitter{
+    display: flex;
+    justify-content: space-between;
+}
+.down_img {
+    display: flex;
+    justify-content: space-between;
+   
+}
